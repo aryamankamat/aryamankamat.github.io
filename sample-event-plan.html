@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Event Planner: Run Sheet, Staffing and Budget | Aryaman Kamat</title>
+<meta name="description" content="A working event planner. Enter tickets, venue capacity and start time to get a sample run sheet, staffing plan, event budget and floor plan.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#2f2ce0">
+<link rel="canonical" href="https://aryamankamat.github.io/sample-event-plan.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Event Planner: Run Sheet, Staffing and Budget | Aryaman Kamat">
+<meta property="og:description" content="A working event planner. Enter tickets, venue capacity and start time to get a sample run sheet, staffing plan, event budget and floor plan.">
+<meta property="og:url" content="https://aryamankamat.github.io/sample-event-plan.html">
+<meta property="og:image" content="https://aryamankamat.github.io/assets/img/share.png">
+<meta property="og:image:alt" content="Aryaman Kamat, event coordination and guest experience">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="planner">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="name" href="index.html">Aryaman Kamat</a>
+    <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="index.html#thursdays">Thursday events</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="sample-event-plan.html" aria-current="page">Event planner</a>
+      <a href="certifications.html">Certificates</a>
+      <a href="about.html">About</a>
+      <a class="cta" href="resume.html">Resume</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="head">
+  <div class="wrap">
+    <h1>Plan an event in one minute</h1>
+    <p class="lead">Change the tickets and the whole plan updates: turnout, staff, budget, floor plan and run sheet.</p>
+    <p class="note"><strong>This is a sample.</strong> The event is made up and the prices are placeholders, not quotes. Most staffing rules come from published guides, linked at the bottom.</p>
+  </div>
+</section>
+<noscript><p class="wrap">The planner needs JavaScript. The rest of the site works without it.</p></noscript>
+<div class="wrap desk">
+  <form id="planner" aria-label="Event details">
+    <label for="tickets">Tickets <output id="tickets-out" for="tickets">180</output></label>
+    <input id="tickets" name="tickets" type="range" min="30" max="500" step="5" value="180">
+    <label for="entry">Entry
+      <select id="entry" name="entry"><option value="paid">Paid tickets</option><option value="free">Free RSVP</option></select>
+    </label>
+    <label for="bar">Bar
+      <select id="bar" name="bar"><option value="beer">Beer and wine</option><option value="full">Full bar</option></select>
+    </label>
+    <label for="capacity">Venue capacity<span class="unit"><input id="capacity" name="capacity" type="number" min="30" max="1000" step="1" value="220"></span></label>
+    <label for="doors">Doors open<input id="doors" name="doors" type="time" value="19:00" required></label>
+    <label for="hours">Length <output id="hours-out" for="hours">4 h</output></label>
+    <input id="hours" name="hours" type="range" min="2" max="8" step="0.5" value="4">
+    <details>
+      <summary>Change the prices</summary>
+      <label for="food">Food per guest<span class="unit">$<input id="food" name="food" type="number" min="0" max="200" step="1" value="14"></span></label>
+      <label for="wage">Staff per hour<span class="unit">$<input id="wage" name="wage" type="number" min="0" max="100" step="0.05" value="22"></span></label>
+      <label for="guard">Security per hour<span class="unit">$<input id="guard" name="guard" type="number" min="0" max="150" step="0.5" value="35"></span></label>
+      <label for="venue">Venue hire<span class="unit">$<input id="venue" name="venue" type="number" min="0" max="50000" step="50" value="1500"></span></label>
+      <label for="sound">Sound and DJ<span class="unit">$<input id="sound" name="sound" type="number" min="0" max="50000" step="50" value="700"></span></label>
+      <label for="decor">Decor and signs<span class="unit">$<input id="decor" name="decor" type="number" min="0" max="50000" step="50" value="450"></span></label>
+      <label for="contingency">Contingency<span class="unit">%<input id="contingency" name="contingency" type="number" min="0" max="30" step="1" value="10"></span></label>
+    </details>
+    <div class="actions">
+      <button class="btn" type="button" id="share">Copy link to this plan</button>
+      <button class="btn line" type="button" id="csv">Download run sheet</button>
+      <button class="btn line" type="button" id="print">Print</button>
+      <button class="text" type="button" id="reset">Start over</button>
+    </div>
+    <p id="status" role="status"></p>
+  </form>
+  <div class="results">
+    <ul id="warnings" class="warnings" role="status"></ul>
+    <section aria-labelledby="h-staff">
+      <h2 id="h-staff">Expect <span id="expected"></span> guests, <span id="people"></span> on the team</h2>
+      <dl id="staff" class="staff"></dl>
+    </section>
+    <section aria-labelledby="h-floor">
+      <h2 id="h-floor">Floor plan</h2>
+      <svg id="plot" viewBox="0 0 800 420" role="img" aria-labelledby="h-floor"></svg>
+    </section>
+    <section aria-labelledby="h-budget">
+      <h2 id="h-budget">Budget: <span id="total"></span></h2>
+      <p><span id="each"></span> per expected guest, before tax. Bar stock is not included.</p>
+      <table class="budget"><tbody id="lines"></tbody></table>
+    </section>
+    <section aria-labelledby="h-run">
+      <h2 id="h-run">Run sheet</h2>
+      <p>Tick cues off as they happen. <strong id="progress"></strong></p>
+      <ol id="cues" class="cues"></ol>
+    </section>
+    <section aria-labelledby="h-how">
+      <h2 id="h-how">Where the numbers come from</h2>
+      <dl class="rules">
+        <div><dt>17% of paid guests and 28% of free RSVPs don’t show up</dt><dd>Median no-show rates from event check-in data. <a href="https://pheedloop.com/blog/event-data-lab-report-5" target="_blank" rel="noopener">PheedLoop, Event Data Lab</a></dd></div>
+        <div><dt>One lane scans 5 tickets a minute</dt><dd>QR scanning can go faster, but phones die and screenshots fail. Each lane gets a second person to check ID. <a href="https://blog.tickera.com/?p=4887" target="_blank" rel="noopener">Tickera, check-in guide</a></dd></div>
+        <div><dt>One bartender for 75 guests, or 50 with a full bar</dt><dd>Mixed drinks take longer to make. <a href="https://liveforce.co/blog/how-many-staff-for-an-event/" target="_blank" rel="noopener">Liveforce, event staffing guide</a></dd></div>
+        <div><dt>Never fewer than two bartenders</dt><dd>Oakville, for example, asks for at least two Smart Serve certified bartenders at permit events. Other cities set their own rules. <a href="https://oakville.ca/community-events/events/event-planning/event-planning-guidelines/" target="_blank" rel="noopener">Town of Oakville, event guidelines</a></dd></div>
+        <div><dt>One host for 50 guests at a buffet</dt><dd>The guide gives one for 35 to 50. Hosts also clear tables and answer questions. <a href="https://intercom.help/faur-event-staffing-inc/en/articles/12861252-staffing-ratios-for-hospitality-quick-reference-guide" target="_blank" rel="noopener">FAUR, staffing ratios</a></dd></div>
+        <div><dt>One security guard for 100 guests</dt><dd>A starting point for concerts. The venue or the permit may ask for more. <a href="https://www.qwick.com/blog/staffing-solutions-for-different-events/" target="_blank" rel="noopener">Qwick, staffing by event type</a></dd></div>
+        <div><dt>Pay can’t go below $17.95 an hour</dt><dd>Ontario’s general minimum wage from October 1, 2026. The sample uses $22. <a href="https://www.ontario.ca/page/minimum-wage-increase" target="_blank" rel="noopener">Government of Ontario</a></dd></div>
+        <div><dt>60% of guests arrive in the first 30 minutes, and 10% is held back for surprises</dt><dd>These two are my own starting points, not published figures. I would replace them with the venue’s past door counts and the client’s budget rules. </dd></div>
+      </dl>
+      <p><strong>Always confirm with the venue:</strong> posted capacity, liquor licence or Special Occasion Permit, the city’s alcohol policy, insurance, first aid and the accessible route.</p>
+    </section>
+  </div>
+</div>
+</main>
+<footer id="contact">
+  <div class="wrap">
+    <h2>Need someone dependable on event day?</h2>
+    <p>I’m looking for Event Coordinator, Events Assistant and Guest Experience roles. I’m relocating to Toronto and open to any city in Ontario. Evenings and weekends are fine.</p>
+    <p class="mail"><a href="mailto:work.aryamankamat@gmail.com">work.aryamankamat@gmail.com</a></p>
+    <div class="actions">
+      <button class="btn" type="button" data-copy="work.aryamankamat@gmail.com">Copy email</button>
+      <a class="btn line" href="https://www.linkedin.com/in/aryaman-kamat/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn line" href="resume.html">Resume</a>
+    </div>
+    <p class="fine">© 2026 Aryaman Kamat. <a href="https://github.com/aryamankamat" target="_blank" rel="noopener">GitHub</a></p>
+  </div>
+</footer>
+<script type="module" src="assets/js/site.js"></script>
+<script type="module" src="assets/js/planner.js"></script>
+</body>
+</html>

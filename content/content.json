@@ -1,0 +1,340 @@
+{
+  "site": {
+    "url": "https://aryamankamat.github.io",
+    "updated": "2026-12-23"
+  },
+  "person": {
+    "name": "Aryaman Kamat",
+    "role": "Event Coordination and Guest Experience",
+    "email": "work.aryamankamat@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/aryaman-kamat/",
+    "github": "https://github.com/aryamankamat",
+    "location": "Ontario, Canada. Relocating to Toronto, open to any city in Ontario.",
+    "availability": "Full-time roles. Evenings and weekends are fine.",
+    "languages": [
+      {
+        "name": "English",
+        "level": "Primary"
+      },
+      {
+        "name": "French",
+        "level": "Intermediate"
+      },
+      {
+        "name": "Hindi",
+        "level": ""
+      },
+      {
+        "name": "Marathi",
+        "level": ""
+      },
+      {
+        "name": "Arabic",
+        "level": "Intermediate"
+      },
+      {
+        "name": "Spanish",
+        "level": "Intermediate"
+      }
+    ]
+  },
+  "portrait": {
+    "src": "",
+    "alt": "",
+    "w": 0,
+    "h": 0
+  },
+  "video": "",
+  "resumePdf": "",
+  "photos": [],
+  "references": [],
+  "jobs": [
+    {
+      "id": "promotion",
+      "stage": "Before doors",
+      "title": "Event promotion",
+      "short": "I helped market each week’s theme on social media.",
+      "detail": "Every week had a new theme, so every week needed fresh promotion. I helped market each event on social media so students knew what to expect before they arrived."
+    },
+    {
+      "id": "tickets",
+      "stage": "Doors open",
+      "title": "Ticketing and guest entry",
+      "short": "I handled tickets at the door and helped guests get settled.",
+      "detail": "The door is a guest’s first impression. I handled tickets and entry, and helped people get inside and settled."
+    },
+    {
+      "id": "bar",
+      "stage": "Busiest hour",
+      "title": "Bar service",
+      "short": "I served guests and kept the line moving.",
+      "detail": "The bar is one of the busiest spots of the night. I served guests using my Smart Serve training and earlier bartending experience, and kept the line moving."
+    },
+    {
+      "id": "stock",
+      "stage": "Late night",
+      "title": "Event inventory",
+      "short": "I tracked supplies and flagged what was needed.",
+      "detail": "Running out of something can stall a night. I tracked supplies for the events and flagged what was needed before it became a problem."
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Smart Serve Certification",
+      "issuer": "Smart Serve Ontario",
+      "use": "Responsible alcohol service",
+      "issued": "Sep 2024",
+      "expires": "Sep 2029",
+      "id": "",
+      "url": "",
+      "group": "event",
+      "file": ""
+    },
+    {
+      "name": "Food Handler Certificate",
+      "issuer": "Food Handlers Certificate Online",
+      "use": "Safe food handling",
+      "issued": "Aug 2024",
+      "expires": "Aug 2029",
+      "id": "272467",
+      "url": "",
+      "group": "event",
+      "file": ""
+    },
+    {
+      "name": "AODA Customer Service Training",
+      "issuer": "Lambton College",
+      "use": "Accessible service for guests with disabilities",
+      "issued": "Feb 2025",
+      "expires": "",
+      "id": "",
+      "url": "",
+      "group": "event",
+      "file": ""
+    },
+    {
+      "name": "Worker Health and Safety Awareness",
+      "issuer": "Government of Ontario",
+      "use": "Workplace health and safety basics",
+      "issued": "Feb 2025",
+      "expires": "",
+      "id": "",
+      "url": "",
+      "group": "event",
+      "file": ""
+    },
+    {
+      "name": "Workplace Violence Training",
+      "issuer": "Lambton College",
+      "use": "Recognizing and reporting workplace violence",
+      "issued": "Feb 2025",
+      "expires": "",
+      "id": "",
+      "url": "",
+      "group": "event",
+      "file": ""
+    },
+    {
+      "name": "Digital Marketing Certified",
+      "issuer": "HubSpot Academy",
+      "use": "Content, social, email and search marketing",
+      "issued": "May 2026",
+      "expires": "Jun 2027",
+      "id": "v2n4srfk",
+      "url": "https://app-na3.hubspot.com/academy/achievements/v2n4srfk/en/1/aryaman-kamat/digital-marketing-certified",
+      "group": "marketing",
+      "file": ""
+    },
+    {
+      "name": "Attract and Engage Customers with Digital Marketing",
+      "issuer": "Google, on Coursera",
+      "use": "Reaching and engaging an audience",
+      "issued": "Jul 2026",
+      "expires": "",
+      "id": "7Z0SOQPNSTE6",
+      "url": "https://www.coursera.org/account/accomplishments/records/7Z0SOQPNSTE6",
+      "group": "marketing",
+      "file": ""
+    },
+    {
+      "name": "Foundations of Digital Marketing and E-commerce",
+      "issuer": "Google, on Coursera",
+      "use": "Digital marketing fundamentals",
+      "issued": "Jul 2026",
+      "expires": "",
+      "id": "NAHQ8LWTDFIG",
+      "url": "https://www.coursera.org/account/accomplishments/records/NAHQ8LWTDFIG",
+      "group": "marketing",
+      "file": ""
+    }
+  ],
+  "experience": [
+    {
+      "group": "events",
+      "role": "Marketing and Events Coordinator (Volunteer)",
+      "org": "Lambton College",
+      "place": "Sarnia, Ontario",
+      "dates": "Sep 2024 to Jun 2026",
+      "summary": "Volunteered at themed student events held every Thursday for 150 to 200 guests, rotating across four areas.",
+      "points": [
+        "Handled ticketing and guest entry at the door and helped guests get settled.",
+        "Served guests at the bar and kept the line moving, using Smart Serve training and bartending experience.",
+        "Tracked event inventory and flagged supplies that were needed.",
+        "Helped market each week’s theme on social media.",
+        "Learned all four jobs and covered whichever one was short."
+      ],
+      "onResume": "points"
+    },
+    {
+      "group": "events",
+      "role": "Shift Supervisor (Part-time)",
+      "org": "Swiss Chalet",
+      "place": "Sarnia, Ontario",
+      "dates": "Feb 2025 to Jul 2026",
+      "summary": "Led front-of-house staff through busy shifts for 18 months while studying full-time.",
+      "points": [
+        "Moved staff to where they were needed at peak hours, so tables kept turning and guests stayed looked after.",
+        "Handled guest complaints in person: listened first, then fixed the problem.",
+        "Balanced speed with order checks to keep service standards steady through the rush.",
+        "Stepped in beside teammates when shifts were stretched."
+      ],
+      "onResume": "points"
+    },
+    {
+      "group": "events",
+      "role": "Sales Associate (Part-time)",
+      "org": "Swiss Chalet",
+      "place": "Sarnia, Ontario",
+      "dates": "Aug 2024 to Feb 2025",
+      "summary": "Served guests, recommended menu items and was promoted to Shift Supervisor in about six months.",
+      "points": [
+        "Got to know regular guests, who asked for me when they visited.",
+        "Upsold consistently by asking what guests enjoyed before recommending anything."
+      ],
+      "onResume": "summary"
+    },
+    {
+      "group": "events",
+      "role": "Junior Bartender and Server",
+      "org": "Billy’s BrewStirs",
+      "place": "Pune, India",
+      "dates": "Feb 2021 to Mar 2022",
+      "summary": "Served guests and supported the bar in a busy venue that also hosted live events.",
+      "points": [
+        "Helped the senior bartender prepare and serve drinks on crowded live event nights.",
+        "Took orders for several tables at once during peak hours.",
+        "Handled cash and card payments and learned the point of sale system."
+      ],
+      "onResume": "points"
+    },
+    {
+      "group": "current",
+      "role": "Team Member (Full-time)",
+      "org": "Tim Hortons",
+      "place": "Sarnia, Ontario",
+      "dates": "Aug 2026 to present",
+      "summary": "Serve guests at the counter in busy periods, keep orders accurate and follow food safety standards.",
+      "points": [],
+      "onResume": "summary"
+    },
+    {
+      "group": "it",
+      "role": "Associate IT Support Engineer",
+      "org": "Persistent Systems",
+      "place": "Pune, India",
+      "dates": "Jul 2023 to Jun 2024",
+      "summary": "Completed a six-month technical training program at a large technology company.",
+      "points": [
+        "Learned to log, prioritize and escalate requests in ServiceNow against response targets.",
+        "Practised explaining technical problems in plain words and communicating with clients.",
+        "Worked with several systems, including Microsoft 365."
+      ],
+      "onResume": "summary"
+    },
+    {
+      "group": "it",
+      "role": "Information Security Engineer Trainee (Internship)",
+      "org": "Algosmic Cybersecurity",
+      "place": "Pune, India",
+      "dates": "Aug 2022 to Oct 2022",
+      "summary": "Security operations trainee who also supported the business development team.",
+      "points": [
+        "Analyzed security logs in Elasticsearch and Kibana to investigate suspicious activity.",
+        "Wrote reports on findings, risks and recommended actions, and briefed the CTO.",
+        "Completed hands-on malware analysis labs."
+      ],
+      "onResume": "summary"
+    }
+  ],
+  "education": [
+    {
+      "award": "Post Graduate Diploma, Full-Stack Software Development",
+      "school": "Lambton College",
+      "place": "Sarnia, Ontario",
+      "dates": "2024 to 2026",
+      "note": "Finished with a 3.51 grade average while working part-time and volunteering at weekly events. Played on the college football team."
+    },
+    {
+      "award": "Bachelor of Computer Applications (BCA)",
+      "school": "Indira College of Commerce and Science",
+      "place": "Pune, India",
+      "dates": "2020 to 2023",
+      "note": "Studied programming, databases and web development while working in a busy bar and restaurant."
+    }
+  ],
+  "transfer": [
+    {
+      "it": "Sorting support requests by urgency",
+      "event": "Deciding which problem gets fixed first when three happen at once"
+    },
+    {
+      "it": "Response targets and clear escalation",
+      "event": "Knowing who to call, and calling them early"
+    },
+    {
+      "it": "Writing up findings, risks and actions",
+      "event": "Handover notes and event recaps people can use"
+    },
+    {
+      "it": "Explaining technical faults in plain words",
+      "event": "Keeping guests, vendors and staff calm and informed"
+    },
+    {
+      "it": "Building web tools",
+      "event": "Turning a guest count into a staffing plan, budget and run sheet"
+    }
+  ],
+  "skills": [
+    {
+      "title": "Event support",
+      "items": [
+        "Event coordination",
+        "Ticketing and guest entry",
+        "On-site event support",
+        "Event inventory",
+        "Event promotion",
+        "Bar service"
+      ]
+    },
+    {
+      "title": "Guest experience",
+      "items": [
+        "Customer service",
+        "Front-of-house leadership",
+        "Shift supervision",
+        "Complaint resolution",
+        "Upselling"
+      ]
+    },
+    {
+      "title": "Tools",
+      "items": [
+        "Microsoft 365",
+        "Canva",
+        "Point of sale (POS) systems",
+        "ServiceNow",
+        "HTML, CSS and JavaScript"
+      ]
+    }
+  ]
+}

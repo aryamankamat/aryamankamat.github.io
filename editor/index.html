@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Site editor</title>
+<link rel="icon" href="/assets/img/icon.svg">
+<link rel="stylesheet" href="/editor/editor.css">
+</head>
+<body>
+<header>
+  <h1>Site editor</h1>
+  <p id="message" role="status">Loading…</p>
+  <a href="/preview/" target="_blank">Preview</a>
+  <button id="save" type="button">Save and rebuild</button>
+</header>
+<main>
+  <nav id="sections" aria-label="Sections"></nav>
+  <form id="form"></form>
+</main>
+<noscript>The editor needs JavaScript.</noscript>
+<script type="module" src="/editor/editor.js"></script>
+</body>
+</html>

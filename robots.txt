@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /editor/
+Sitemap: https://aryamankamat.github.io/sitemap.xml
