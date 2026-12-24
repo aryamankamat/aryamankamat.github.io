@@ -9,7 +9,7 @@ const choice = (key, label, options) => ({ key, label, type: 'choice', options }
 const sections = [
   {
     title: 'Event photos', at: 'photos', list: 'photo',
-    help: 'Shown on the home page under the Thursday events. Get permission from people you can recognize.',
+    help: 'Shown on the home page after your experience. Get permission from people you can recognize.',
     fields: [image('src', 'Photo'), text('alt', 'What the photo shows')],
   },
   {

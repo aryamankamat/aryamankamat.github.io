@@ -1,7 +1,7 @@
 import { esc, each, newTab } from './helpers.js';
 
 const NAV = [
-  ['index.html#thursdays', 'Thursday events'],
+  ['index.html#skills', 'Skills'],
   ['index.html#experience', 'Experience'],
   ['sample-event-plan.html', 'Event planner'],
   ['certifications.html', 'Certificates'],

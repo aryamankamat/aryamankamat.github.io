@@ -21,7 +21,7 @@ export default (content, draft) => {
 </section>
 <section class="wrap story">
   <p>While I was studying in Pune, I worked behind a bar in a venue that hosted live events. That is where I first saw how much preparation sits behind a good night.</p>
-  <p>I finished my degree in computer applications, trained in IT support and cybersecurity, and came to Canada for a diploma in full-stack software development. Alongside it, I worked part-time at Swiss Chalet, where I was promoted to Shift Supervisor in about six months. Every Thursday, I volunteered at student events.</p>
+  <p>I finished my degree in computer applications, trained in IT support and cybersecurity, and came to Canada for a diploma in full-stack software development. Alongside it, I worked part-time at Swiss Chalet, where I was promoted to Shift Supervisor, and volunteered at weekly student events.</p>
   <p>The degree was in software. The work I kept returning to was looking after guests and helping a busy night run well. So I’m moving into events, and it’s a deliberate choice.</p>
   <p>Outside work, I practise DJing and follow techno and live music. It has taught me to notice how sound, timing and a crowd shape a night.</p>
   <p>I speak ${esc(spoken(person.languages))}.</p>

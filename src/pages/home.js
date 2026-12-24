@@ -5,7 +5,7 @@ function gallery(photos, draft) {
   if (!photos.length && !draft) return '';
   return `<div class="wrap photos">
 ${each(photos, (p) => `<img src="${esc(p.src)}" alt="${esc(p.alt)}" width="${p.w}" height="${p.h}" loading="lazy">`)}
-${photos.length ? '' : each(['Thursday event photo', 'The team at work', 'Bar or door set-up'], (text) => spot(draft, text))}
+${photos.length ? '' : each(['Event photo', 'The team at work', 'Bar or restaurant floor'], (text) => spot(draft, text))}
 </div>`;
 }
 
@@ -21,26 +21,26 @@ function quotes(references, draft) {
 }
 
 export default (content, draft) => {
-  const { jobs, photos, portrait, references, experience, transfer, certificates } = content;
+  const { jobs, strengths, photos, portrait, references, experience, transfer, certificates } = content;
 
   return layout(content, {
     file: 'index.html',
     title: 'Aryaman Kamat | Event Coordinator, Toronto and Ontario',
     description:
-      'Aryaman Kamat: event coordination and guest experience. Volunteered at weekly events for 150 to 200 guests, 18 months as a shift supervisor, Smart Serve certified. Relocating to Toronto.',
+      'Aryaman Kamat: event coordination, guest experience, front-of-house supervision, and food and beverage service. Smart Serve certified. Relocating to Toronto.',
     scripts: ['floor.js'],
     body: `<section class="hero">
   <div class="wrap">
     <div class="pitch">
       ${portrait.src ? `<img class="portrait" src="${esc(portrait.src)}" alt="${esc(portrait.alt)}" width="${portrait.w}" height="${portrait.h}">` : spot(draft, 'Your portrait')}
       <h1>I’m Aryaman. I help event nights run well, from doors open to last guest out.</h1>
-      <p>Event coordination and guest experience. I volunteered at weekly events for 150 to 200 guests and spent 18 months supervising busy restaurant shifts. I’m relocating to Toronto and open to all of Ontario.</p>
+      <p>I work in hospitality and events. I’ve supervised a front-of-house team, served behind the bar on live event nights, and volunteered as an event coordinator. I’m relocating to Toronto and open to all of Ontario.</p>
       <div class="actions">
         <a class="btn" href="resume.html">See my resume</a>
         <a class="btn line" href="sample-event-plan.html">Try the event planner</a>
       </div>
     </div>
-    <div class="night" role="group" aria-label="A Thursday night, shown as a floor plan">
+    <div class="night" role="group" aria-label="An event night, shown as a floor plan">
       <canvas id="floor" role="img" aria-label="Animated floor plan. Each dot is one guest moving from the entrance to the bar and the stage."></canvas>
       <div class="stages">
 ${each(jobs, (j) => `        <button type="button" data-stage="${j.id}" data-caption="${esc(`${j.title}: ${j.short}`)}" aria-pressed="false">${esc(j.stage)}</button>`)}
@@ -58,23 +58,31 @@ ${each(jobs, (j) => `        <button type="button" data-stage="${j.id}" data-cap
 
 <section class="facts" aria-label="At a glance">
   <dl class="wrap">
-    <div><dt>guests at each weekly event</dt><dd>150 to 200</dd></div>
-    <div><dt>event areas I worked in</dt><dd>4</dd></div>
+    <div><dt>guests at the student events I supported</dt><dd>150 to 200</dd></div>
+    <div><dt>hospitality and event teams I’ve worked with</dt><dd>4</dd></div>
     <div><dt>supervising restaurant shifts</dt><dd>18 months</dd></div>
     <div><dt>Smart Serve valid until</dt><dd>Sep 2029</dd></div>
   </dl>
 </section>
 
-<section id="thursdays" class="case">
+<section id="skills" class="case">
   <div class="wrap">
-    <h2>Four jobs, one Thursday night</h2>
-    <p class="lead">Lambton College ran a themed student event every Thursday. I volunteered from September 2024 to June 2026, while studying full-time and working part-time. I learned all four jobs so I could cover whichever one was short.</p>
+    <h2>What I bring to an event team</h2>
+    <p class="lead">I’ve worked behind a bar, on a restaurant floor and at student events. These are the skills I use across all of them.</p>
     <ol class="flow">
-${each(jobs, (j) => `      <li><span>${esc(j.stage)}</span><h3>${esc(j.title)}</h3><p>${esc(j.detail)}</p></li>`)}
+${each(strengths, (s) => `      <li><h3>${esc(s.title)}</h3><p>${esc(s.detail)}</p><p class="where">${esc(s.where)}</p></li>`)}
     </ol>
   </div>
-  ${gallery(photos, draft)}
 </section>
+
+<section id="experience" class="wrap">
+  <h2>Events and hospitality experience</h2>
+${each(experience.filter((e) => e.group === 'events'), role)}
+  <p class="now">I currently work full-time as a Team Member at Tim Hortons in Sarnia.</p>
+</section>
+
+${gallery(photos, draft)}
+${quotes(references, draft)}
 
 <section class="plan-ad">
   <div class="wrap">
@@ -93,14 +101,6 @@ ${each(jobs, (j) => `      <li><span>${esc(j.stage)}</span><h3>${esc(j.title)}</
     </ol>
   </div>
 </section>
-
-<section id="experience" class="wrap">
-  <h2>Events and hospitality experience</h2>
-${each(experience.filter((e) => e.group === 'events'), role)}
-  <p class="now">I currently work full-time as a Team Member at Tim Hortons in Sarnia.</p>
-</section>
-
-${quotes(references, draft)}
 
 <section class="it">
   <div class="wrap">

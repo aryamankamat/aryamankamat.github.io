@@ -34,7 +34,7 @@ export default (content) => {
   </header>
   <section>
     <h2>Summary</h2>
-    <p>Event volunteer and shift supervisor with hands-on experience in ticketing, bar service, inventory and promotion at weekly events for 150 to 200 guests. Led front-of-house staff for 18 months while studying full-time. Smart Serve and Food Handler certified. Moving from IT into events. ${esc(person.availability)}</p>
+    <p>Hospitality and events worker with hands-on experience in front-of-house supervision, guest relations, bartending, food and beverage service, ticketing and on-site event support. Smart Serve and Food Handler certified. Moving from IT into events. ${esc(person.availability)}</p>
   </section>
   <section>
     <h2>Skills</h2>

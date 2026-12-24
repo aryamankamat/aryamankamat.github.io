@@ -1,7 +1,7 @@
 {
   "site": {
     "url": "https://aryamankamat.github.io",
-    "updated": "2026-12-23"
+    "updated": "2026-12-24"
   },
   "person": {
     "name": "Aryaman Kamat",
@@ -171,22 +171,6 @@
   "experience": [
     {
       "group": "events",
-      "role": "Marketing and Events Coordinator (Volunteer)",
-      "org": "Lambton College",
-      "place": "Sarnia, Ontario",
-      "dates": "Sep 2024 to Jun 2026",
-      "summary": "Volunteered at themed student events held every Thursday for 150 to 200 guests, rotating across four areas.",
-      "points": [
-        "Handled ticketing and guest entry at the door and helped guests get settled.",
-        "Served guests at the bar and kept the line moving, using Smart Serve training and bartending experience.",
-        "Tracked event inventory and flagged supplies that were needed.",
-        "Helped market each week’s theme on social media.",
-        "Learned all four jobs and covered whichever one was short."
-      ],
-      "onResume": "points"
-    },
-    {
-      "group": "events",
       "role": "Shift Supervisor (Part-time)",
       "org": "Swiss Chalet",
       "place": "Sarnia, Ontario",
@@ -206,12 +190,28 @@
       "org": "Swiss Chalet",
       "place": "Sarnia, Ontario",
       "dates": "Aug 2024 to Feb 2025",
-      "summary": "Served guests, recommended menu items and was promoted to Shift Supervisor in about six months.",
+      "summary": "Served guests, recommended menu items and was promoted to Shift Supervisor.",
       "points": [
         "Got to know regular guests, who asked for me when they visited.",
         "Upsold consistently by asking what guests enjoyed before recommending anything."
       ],
       "onResume": "summary"
+    },
+    {
+      "group": "events",
+      "role": "Marketing and Events Coordinator (Volunteer)",
+      "org": "Lambton College",
+      "place": "Sarnia, Ontario",
+      "dates": "Sep 2024 to Jun 2026",
+      "summary": "Volunteered at weekly themed student events for 150 to 200 guests, with on-site event support and promotion.",
+      "points": [
+        "Handled ticketing and guest entry at the door.",
+        "Served guests at the bar, using Smart Serve training.",
+        "Tracked event inventory and flagged what was needed.",
+        "Helped promote each week’s theme on social media.",
+        "Learned each of these jobs and covered where the team was short."
+      ],
+      "onResume": "points"
     },
     {
       "group": "events",
@@ -309,21 +309,30 @@
       "title": "Event support",
       "items": [
         "Event coordination",
-        "Ticketing and guest entry",
         "On-site event support",
+        "Ticketing and guest entry",
         "Event inventory",
-        "Event promotion",
-        "Bar service"
+        "Event marketing"
       ]
     },
     {
       "title": "Guest experience",
       "items": [
         "Customer service",
+        "Guest relations",
         "Front-of-house leadership",
-        "Shift supervision",
+        "Staff supervision",
         "Complaint resolution",
         "Upselling"
+      ]
+    },
+    {
+      "title": "Food and beverage",
+      "items": [
+        "Bartending",
+        "Table service",
+        "Food safety",
+        "Cash handling"
       ]
     },
     {
@@ -335,6 +344,28 @@
         "ServiceNow",
         "HTML, CSS and JavaScript"
       ]
+    }
+  ],
+  "strengths": [
+    {
+      "title": "Event coordination",
+      "detail": "On-site event support, ticketing, guest entry, inventory and event promotion.",
+      "where": "Lambton College"
+    },
+    {
+      "title": "Guest experience",
+      "detail": "Customer service, guest relations and fixing complaints calmly, in person.",
+      "where": "Swiss Chalet, Tim Hortons"
+    },
+    {
+      "title": "Front-of-house supervision",
+      "detail": "Moving staff to where they’re needed and keeping service steady at peak hours.",
+      "where": "Swiss Chalet"
+    },
+    {
+      "title": "Food and beverage",
+      "detail": "Bartending, table service, food safety, payments and POS systems.",
+      "where": "Billy’s BrewStirs, Swiss Chalet, Lambton College"
     }
   ]
 }
