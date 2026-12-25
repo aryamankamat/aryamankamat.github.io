@@ -15,9 +15,9 @@ export default (content) => {
 
   return layout(content, {
     file: 'resume.html',
-    title: 'Resume: Event Coordinator and Guest Experience | Aryaman Kamat',
+    title: 'Resume: Event Coordination and Guest Services | Aryaman Kamat',
     description:
-      'One-page resume for Aryaman Kamat: event coordination, guest experience, shift supervision, Smart Serve certified, relocating to Toronto.',
+      'One-page resume for Aryaman Kamat: event coordination, guest services, front-of-house supervision, Smart Serve certified, relocating to Toronto.',
     cls: 'cv-page',
     body: `<div class="wrap cv-bar">
   <p>One page, ready to print or save as a PDF.</p>
@@ -33,24 +33,24 @@ export default (content) => {
     <p>${esc(person.email)} · linkedin.com/in/aryaman-kamat · aryamankamat.github.io<br>${esc(person.location)}</p>
   </header>
   <section>
-    <h2>Summary</h2>
-    <p>Hospitality and events worker with hands-on experience in front-of-house supervision, guest relations, bartending, food and beverage service, ticketing and on-site event support. Smart Serve and Food Handler certified. Moving from IT into events. ${esc(person.availability)}</p>
+    <h2>Professional summary</h2>
+    <p>Hospitality professional with experience supervising front-of-house teams, resolving guest concerns and delivering a consistent guest experience in high-volume food and beverage settings. Volunteer event coordinator for student events of 150 to 200 guests, supporting ticketing, bar service, inventory and promotion. Smart Serve and Food Handler certified. Quick to learn event and booking software thanks to an IT background. ${esc(person.availability)}</p>
   </section>
   <section>
-    <h2>Skills</h2>
+    <h2>Core skills</h2>
 ${each(skills, (s) => `    <p><strong>${esc(s.title)}:</strong> ${esc(s.items.join(', '))}</p>`)}
     <p><strong>Languages:</strong> ${esc(person.languages.map(languageText).join(', '))}</p>
   </section>
   <section>
-    <h2>Events and hospitality experience</h2>
+    <h2>Hospitality and event experience</h2>
 ${each(experience.filter((e) => e.group === 'events'), job)}
   </section>
   <section>
-    <h2>Other experience</h2>
+    <h2>Additional experience</h2>
 ${each(experience.filter((e) => e.group !== 'events'), job)}
   </section>
   <section>
-    <h2>Certificates</h2>
+    <h2>Certifications</h2>
     <p>${esc(certificates.map(certText).join(', '))}</p>
   </section>
   <section>

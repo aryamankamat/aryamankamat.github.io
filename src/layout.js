@@ -4,7 +4,7 @@ const NAV = [
   ['index.html#skills', 'Skills'],
   ['index.html#experience', 'Experience'],
   ['sample-event-plan.html', 'Event planner'],
-  ['certifications.html', 'Certificates'],
+  ['certifications.html', 'Certifications'],
   ['about.html', 'About'],
 ];
 
@@ -18,7 +18,7 @@ const searchData = ({ site, person, skills, education, certificates }) => ({
     name: person.name,
     url: `${site.url}/`,
     email: `mailto:${person.email}`,
-    description: 'Event coordination and guest experience candidate relocating to Toronto and open to roles across Ontario.',
+    description: 'Event coordination and guest services candidate relocating to Toronto and open to roles across Ontario.',
     sameAs: [person.linkedin, person.github],
     knowsAbout: skills.flatMap((s) => s.items),
     knowsLanguage: person.languages.map((l) => l.name),
@@ -29,8 +29,8 @@ const searchData = ({ site, person, skills, education, certificates }) => ({
 
 const footer = ({ site, person }) => `<footer id="contact">
   <div class="wrap">
-    <h2>Need someone dependable on event day?</h2>
-    <p>I’m looking for Event Coordinator, Events Assistant and Guest Experience roles. I’m relocating to Toronto and open to any city in Ontario. Evenings and weekends are fine.</p>
+    <h2>Hiring for your events team? Let’s talk.</h2>
+    <p>I’m looking for Event Coordinator, Events Assistant, Banquet and Guest Services roles. I’m relocating to Toronto and open to roles across Ontario. Available evenings and weekends.</p>
     <p class="mail"><a href="mailto:${person.email}">${person.email}</a></p>
     <div class="actions">
       <button class="btn" type="button" data-copy="${person.email}">Copy email</button>

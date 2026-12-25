@@ -5,12 +5,12 @@
   },
   "person": {
     "name": "Aryaman Kamat",
-    "role": "Event Coordination and Guest Experience",
+    "role": "Event Coordination | Guest Services | Front-of-House Supervision",
     "email": "work.aryamankamat@gmail.com",
     "linkedin": "https://www.linkedin.com/in/aryaman-kamat/",
     "github": "https://github.com/aryamankamat",
-    "location": "Ontario, Canada. Relocating to Toronto, open to any city in Ontario.",
-    "availability": "Full-time roles. Evenings and weekends are fine.",
+    "location": "Relocating to Toronto. Open to roles across Ontario.",
+    "availability": "Available evenings and weekends.",
     "languages": [
       {
         "name": "English",
@@ -53,36 +53,36 @@
       "id": "promotion",
       "stage": "Before doors",
       "title": "Event promotion",
-      "short": "I helped market each week’s theme on social media.",
-      "detail": "Every week had a new theme, so every week needed fresh promotion. I helped market each event on social media so students knew what to expect before they arrived."
+      "short": "I promoted each week’s theme on social media.",
+      "detail": "Each event had its own theme. I helped promote it on social media so students knew what to expect before they arrived."
     },
     {
       "id": "tickets",
       "stage": "Doors open",
-      "title": "Ticketing and guest entry",
-      "short": "I handled tickets at the door and helped guests get settled.",
-      "detail": "The door is a guest’s first impression. I handled tickets and entry, and helped people get inside and settled."
+      "title": "Ticketing and guest check-in",
+      "short": "I handled tickets at the door and welcomed guests as they arrived.",
+      "detail": "Check-in sets the tone for the evening. I handled tickets, managed entry with the team and helped guests get settled."
     },
     {
       "id": "bar",
       "stage": "Busiest hour",
-      "title": "Bar service",
-      "short": "I served guests and kept the line moving.",
-      "detail": "The bar is one of the busiest spots of the night. I served guests using my Smart Serve training and earlier bartending experience, and kept the line moving."
+      "title": "Bar and beverage service",
+      "short": "I served guests responsibly and kept the line moving.",
+      "detail": "The bar is one of the busiest points of any event. I served guests to Smart Serve standards, drawing on earlier bartending experience, and kept the line moving."
     },
     {
       "id": "stock",
       "stage": "Late night",
       "title": "Event inventory",
-      "short": "I tracked supplies and flagged what was needed.",
-      "detail": "Running out of something can stall a night. I tracked supplies for the events and flagged what was needed before it became a problem."
+      "short": "I monitored supplies and reported what needed restocking.",
+      "detail": "Running short can stall an evening. I monitored supplies and reported restocking needs to the team."
     }
   ],
   "certificates": [
     {
       "name": "Smart Serve Certification",
       "issuer": "Smart Serve Ontario",
-      "use": "Responsible alcohol service",
+      "use": "Responsible alcohol sales and service in Ontario",
       "issued": "Sep 2024",
       "expires": "Sep 2029",
       "id": "",
@@ -104,29 +104,7 @@
     {
       "name": "AODA Customer Service Training",
       "issuer": "Lambton College",
-      "use": "Accessible service for guests with disabilities",
-      "issued": "Feb 2025",
-      "expires": "",
-      "id": "",
-      "url": "",
-      "group": "event",
-      "file": ""
-    },
-    {
-      "name": "Worker Health and Safety Awareness",
-      "issuer": "Government of Ontario",
-      "use": "Workplace health and safety basics",
-      "issued": "Feb 2025",
-      "expires": "",
-      "id": "",
-      "url": "",
-      "group": "event",
-      "file": ""
-    },
-    {
-      "name": "Workplace Violence Training",
-      "issuer": "Lambton College",
-      "use": "Recognizing and reporting workplace violence",
+      "use": "Accessible customer service under Ontario’s AODA standards",
       "issued": "Feb 2025",
       "expires": "",
       "id": "",
@@ -175,12 +153,11 @@
       "org": "Swiss Chalet",
       "place": "Sarnia, Ontario",
       "dates": "Feb 2025 to Jul 2026",
-      "summary": "Led front-of-house staff through busy shifts for 18 months while studying full-time.",
+      "summary": "Supervised the front-of-house team in a high-volume, full-service restaurant while completing a full-time diploma.",
       "points": [
-        "Moved staff to where they were needed at peak hours, so tables kept turning and guests stayed looked after.",
-        "Handled guest complaints in person: listened first, then fixed the problem.",
-        "Balanced speed with order checks to keep service standards steady through the rush.",
-        "Stepped in beside teammates when shifts were stretched."
+        "Supervised front-of-house staff during peak periods, reassigning team members as demand shifted to maintain table turnover and service standards.",
+        "Resolved guest complaints in person through active listening and prompt service recovery.",
+        "Monitored order accuracy and service timing, stepping in on the floor whenever a shift was stretched."
       ],
       "onResume": "points"
     },
@@ -190,10 +167,10 @@
       "org": "Swiss Chalet",
       "place": "Sarnia, Ontario",
       "dates": "Aug 2024 to Feb 2025",
-      "summary": "Served guests, recommended menu items and was promoted to Shift Supervisor.",
+      "summary": "Upsold through personal recommendations, built rapport with regular guests and was promoted to Shift Supervisor.",
       "points": [
-        "Got to know regular guests, who asked for me when they visited.",
-        "Upsold consistently by asking what guests enjoyed before recommending anything."
+        "Built rapport with regular guests, who asked for me on return visits.",
+        "Upsold menu items through personal recommendations based on each guest’s preferences."
       ],
       "onResume": "summary"
     },
@@ -203,13 +180,13 @@
       "org": "Lambton College",
       "place": "Sarnia, Ontario",
       "dates": "Sep 2024 to Jun 2026",
-      "summary": "Volunteered at weekly themed student events for 150 to 200 guests, with on-site event support and promotion.",
+      "summary": "Supported on-site operations and promotion for weekly themed student events of 150 to 200 guests.",
       "points": [
-        "Handled ticketing and guest entry at the door.",
-        "Served guests at the bar, using Smart Serve training.",
-        "Tracked event inventory and flagged what was needed.",
-        "Helped promote each week’s theme on social media.",
-        "Learned each of these jobs and covered where the team was short."
+        "Handled ticketing, check-in and guest entry, welcoming attendees on arrival.",
+        "Provided bar and beverage service in line with Smart Serve standards.",
+        "Monitored event inventory and communicated restocking needs to the team.",
+        "Promoted weekly event themes to students on social media.",
+        "Cross-trained in each event function and covered wherever the team needed support."
       ],
       "onResume": "points"
     },
@@ -219,11 +196,11 @@
       "org": "Billy’s BrewStirs",
       "place": "Pune, India",
       "dates": "Feb 2021 to Mar 2022",
-      "summary": "Served guests and supported the bar in a busy venue that also hosted live events.",
+      "summary": "Provided bar and table service in a high-volume venue that hosted live events.",
       "points": [
-        "Helped the senior bartender prepare and serve drinks on crowded live event nights.",
-        "Took orders for several tables at once during peak hours.",
-        "Handled cash and card payments and learned the point of sale system."
+        "Assisted the senior bartender with drink preparation and service on crowded live event nights.",
+        "Served several tables at once during peak hours, keeping guests updated on their orders.",
+        "Processed cash and card payments accurately using the point of sale (POS) system."
       ],
       "onResume": "points"
     },
@@ -233,7 +210,7 @@
       "org": "Tim Hortons",
       "place": "Sarnia, Ontario",
       "dates": "Aug 2026 to present",
-      "summary": "Serve guests at the counter in busy periods, keep orders accurate and follow food safety standards.",
+      "summary": "Provide friendly, accurate counter service in a fast-paced restaurant, following food safety standards.",
       "points": [],
       "onResume": "summary"
     },
@@ -243,11 +220,11 @@
       "org": "Persistent Systems",
       "place": "Pune, India",
       "dates": "Jul 2023 to Jun 2024",
-      "summary": "Completed a six-month technical training program at a large technology company.",
+      "summary": "Completed a six-month program in ticket prioritization, escalation and client communication (ServiceNow).",
       "points": [
         "Learned to log, prioritize and escalate requests in ServiceNow against response targets.",
-        "Practised explaining technical problems in plain words and communicating with clients.",
-        "Worked with several systems, including Microsoft 365."
+        "Practised explaining technical issues to clients in clear, everyday language.",
+        "Worked across several business systems, including Microsoft 365."
       ],
       "onResume": "summary"
     },
@@ -257,7 +234,7 @@
       "org": "Algosmic Cybersecurity",
       "place": "Pune, India",
       "dates": "Aug 2022 to Oct 2022",
-      "summary": "Security operations trainee who also supported the business development team.",
+      "summary": "Analyzed security logs, documented risks and recommended actions, and briefed the CTO on findings.",
       "points": [
         "Analyzed security logs in Elasticsearch and Kibana to investigate suspicious activity.",
         "Wrote reports on findings, risks and recommended actions, and briefed the CTO.",
@@ -272,99 +249,101 @@
       "school": "Lambton College",
       "place": "Sarnia, Ontario",
       "dates": "2024 to 2026",
-      "note": "Finished with a 3.51 grade average while working part-time and volunteering at weekly events. Played on the college football team."
+      "note": "Graduated with a 3.51 GPA while working part-time in hospitality and volunteering at student events. Played on the college football team."
     },
     {
       "award": "Bachelor of Computer Applications (BCA)",
       "school": "Indira College of Commerce and Science",
       "place": "Pune, India",
       "dates": "2020 to 2023",
-      "note": "Studied programming, databases and web development while working in a busy bar and restaurant."
+      "note": "Studied programming, databases and web development, and worked in bar and restaurant service during the program."
     }
   ],
   "transfer": [
     {
-      "it": "Sorting support requests by urgency",
-      "event": "Deciding which problem gets fixed first when three happen at once"
+      "it": "Prioritizing support requests by urgency",
+      "event": "Triaging competing issues during a live event"
     },
     {
-      "it": "Response targets and clear escalation",
-      "event": "Knowing who to call, and calling them early"
+      "it": "Response targets and escalation paths",
+      "event": "Bringing in the right person before a small issue grows"
     },
     {
-      "it": "Writing up findings, risks and actions",
-      "event": "Handover notes and event recaps people can use"
+      "it": "Documenting findings, risks and actions",
+      "event": "Clear shift handovers and post-event reports"
     },
     {
-      "it": "Explaining technical faults in plain words",
-      "event": "Keeping guests, vendors and staff calm and informed"
+      "it": "Explaining technical issues simply",
+      "event": "Clear communication with guests, vendors and staff"
     },
     {
-      "it": "Building web tools",
-      "event": "Turning a guest count into a staffing plan, budget and run sheet"
+      "it": "Learning new software quickly",
+      "event": "Picking up registration, booking and POS platforms"
     }
   ],
   "skills": [
     {
-      "title": "Event support",
+      "title": "Event operations",
       "items": [
         "Event coordination",
         "On-site event support",
-        "Ticketing and guest entry",
+        "Ticketing and check-in",
         "Event inventory",
-        "Event marketing"
+        "Event promotion"
       ]
     },
     {
-      "title": "Guest experience",
+      "title": "Guest services",
       "items": [
-        "Customer service",
         "Guest relations",
-        "Front-of-house leadership",
-        "Staff supervision",
-        "Complaint resolution",
-        "Upselling"
+        "Customer service",
+        "Front-of-house supervision",
+        "Team leadership",
+        "Conflict resolution"
       ]
     },
     {
       "title": "Food and beverage",
       "items": [
         "Bartending",
+        "Beverage service",
         "Table service",
         "Food safety",
-        "Cash handling"
+        "Cash handling",
+        "POS systems"
       ]
     },
     {
-      "title": "Tools",
+      "title": "Strengths and software",
       "items": [
+        "Communication",
+        "Time management",
+        "Organization",
         "Microsoft 365",
         "Canva",
-        "Point of sale (POS) systems",
-        "ServiceNow",
-        "HTML, CSS and JavaScript"
+        "ServiceNow"
       ]
     }
   ],
   "strengths": [
     {
-      "title": "Event coordination",
-      "detail": "On-site event support, ticketing, guest entry, inventory and event promotion.",
+      "title": "Event operations support",
+      "detail": "Ticketing, guest check-in, beverage service, event inventory and promotion for events of 150 to 200 guests.",
       "where": "Lambton College"
     },
     {
-      "title": "Guest experience",
-      "detail": "Customer service, guest relations and fixing complaints calmly, in person.",
+      "title": "Guest services",
+      "detail": "Warm, attentive service, personal recommendations and calm complaint resolution.",
       "where": "Swiss Chalet, Tim Hortons"
     },
     {
       "title": "Front-of-house supervision",
-      "detail": "Moving staff to where they’re needed and keeping service steady at peak hours.",
+      "detail": "Directing staff during peak periods, supporting the team on the floor and maintaining service standards.",
       "where": "Swiss Chalet"
     },
     {
-      "title": "Food and beverage",
-      "detail": "Bartending, table service, food safety, payments and POS systems.",
+      "title": "Food and beverage service",
+      "detail": "Bartending, table service, food safety, cash handling and POS systems.",
       "where": "Billy’s BrewStirs, Swiss Chalet, Lambton College"
     }
   ]

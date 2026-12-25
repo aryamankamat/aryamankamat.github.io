@@ -2,8 +2,8 @@ import { layout } from '../layout.js';
 import { esc, each, newTab, spot, isPdf } from '../helpers.js';
 
 const groups = [
-  ['event', 'Ready to work an event in Ontario', 'Alcohol service, food safety, accessibility and workplace safety.'],
-  ['marketing', 'Able to help fill the room', 'Digital marketing training that supports event promotion.'],
+  ['event', 'Hospitality and food service', 'Responsible alcohol service, food safety and accessible customer service.'],
+  ['marketing', 'Marketing and event promotion', 'Digital marketing training I can apply to promoting events.'],
 ];
 
 function scan(cert, draft) {
@@ -31,13 +31,13 @@ function row(cert, draft) {
 export default (content, draft) =>
   layout(content, {
     file: 'certifications.html',
-    title: 'Smart Serve, Food Handler and Marketing Certificates | Aryaman Kamat',
+    title: 'Smart Serve, Food Handler and Marketing Certifications | Aryaman Kamat',
     description:
-      'Certificates held by Aryaman Kamat: Smart Serve, Food Handler, AODA customer service, Ontario worker safety, and digital marketing from Google and HubSpot.',
+      'Certifications held by Aryaman Kamat: Smart Serve, Food Handler, AODA customer service, and digital marketing from Google and HubSpot.',
     body: `<section class="head">
   <div class="wrap">
-    <h1>Certificates</h1>
-    <p class="lead">Smart Serve and food safety for the event floor, and marketing training for filling it.</p>
+    <h1>Certifications</h1>
+    <p class="lead">Training in responsible service, food safety, accessibility and digital marketing.</p>
   </div>
 </section>
 ${each(groups, ([key, title, intro]) => `<section class="wrap certs">
