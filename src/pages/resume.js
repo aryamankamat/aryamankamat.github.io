@@ -34,7 +34,7 @@ export default (content) => {
   </header>
   <section>
     <h2>Professional summary</h2>
-    <p>Hospitality professional with experience supervising front-of-house teams, resolving guest concerns and delivering a consistent guest experience in high-volume food and beverage settings. Volunteer event coordinator for student events of 150 to 200 guests, supporting ticketing, bar service, inventory and promotion. Smart Serve and Food Handler certified. Quick to learn event and booking software thanks to an IT background. ${esc(person.availability)}</p>
+    <p>Former restaurant shift supervisor and volunteer event coordinator with front-of-house, bartending and guest relations experience. Supervised restaurant staff through peak service at Swiss Chalet, and supported ticketing, bar service, inventory and promotion at student events of 150 to 200 guests. Smart Serve and Food Handler certified. IT training makes new event, booking and POS software quick to learn. ${esc(person.availability)}</p>
   </section>
   <section>
     <h2>Core skills</h2>
@@ -51,7 +51,7 @@ ${each(experience.filter((e) => e.group !== 'events'), job)}
   </section>
   <section>
     <h2>Certifications</h2>
-    <p>${esc(certificates.map(certText).join(', '))}</p>
+    <p>${esc(certificates.filter((c) => c.group !== 'workplace').map(certText).join(', '))}</p>
   </section>
   <section>
     <h2>Education</h2>

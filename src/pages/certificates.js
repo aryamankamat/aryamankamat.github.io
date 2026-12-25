@@ -4,6 +4,7 @@ import { esc, each, newTab, spot, isPdf } from '../helpers.js';
 const groups = [
   ['event', 'Hospitality and food service', 'Responsible alcohol service, food safety and accessible customer service.'],
   ['marketing', 'Marketing and event promotion', 'Digital marketing training I can apply to promoting events.'],
+  ['workplace', 'Workplace training', 'Health and safety training completed in Ontario.'],
 ];
 
 function scan(cert, draft) {

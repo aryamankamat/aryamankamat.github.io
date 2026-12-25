@@ -105,7 +105,7 @@ ${quotes(references, draft)}
 <section class="it">
   <div class="wrap">
     <h2>Transferable skills from IT</h2>
-    <p class="lead">My first career taught me to prioritize, document and stay calm when something breaks. All three matter on event day.</p>
+    <p class="lead">IT support training taught me to prioritize, write things down and stay calm when something breaks. I use all three on a busy shift.</p>
     <table>
       <thead><tr><th scope="col">What I learned in IT</th><th scope="col">How it applies to events</th></tr></thead>
       <tbody>

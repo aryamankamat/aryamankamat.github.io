@@ -1,7 +1,7 @@
 {
   "site": {
     "url": "https://aryamankamat.github.io",
-    "updated": "2026-12-24"
+    "updated": "2026-12-25"
   },
   "person": {
     "name": "Aryaman Kamat",
@@ -14,7 +14,7 @@
     "languages": [
       {
         "name": "English",
-        "level": "Primary"
+        "level": "Fluent"
       },
       {
         "name": "French",
@@ -45,7 +45,7 @@
     "h": 0
   },
   "video": "",
-  "resumePdf": "",
+  "resumePdf": "assets/uploads/aryaman-kamat-resume.pdf",
   "photos": [],
   "references": [],
   "jobs": [
@@ -144,6 +144,28 @@
       "url": "https://www.coursera.org/account/accomplishments/records/NAHQ8LWTDFIG",
       "group": "marketing",
       "file": ""
+    },
+    {
+      "name": "Worker Health and Safety Awareness",
+      "issuer": "Government of Ontario",
+      "use": "Worker rights, hazards and safe work practices in Ontario",
+      "issued": "Feb 2025",
+      "expires": "",
+      "id": "",
+      "url": "",
+      "group": "workplace",
+      "file": ""
+    },
+    {
+      "name": "Workplace Violence Training",
+      "issuer": "Lambton College",
+      "use": "Recognizing and reporting workplace violence",
+      "issued": "Feb 2025",
+      "expires": "",
+      "id": "",
+      "url": "",
+      "group": "workplace",
+      "file": ""
     }
   ],
   "experience": [
@@ -155,9 +177,9 @@
       "dates": "Feb 2025 to Jul 2026",
       "summary": "Supervised the front-of-house team in a high-volume, full-service restaurant while completing a full-time diploma.",
       "points": [
-        "Supervised front-of-house staff during peak periods, reassigning team members as demand shifted to maintain table turnover and service standards.",
-        "Resolved guest complaints in person through active listening and prompt service recovery.",
-        "Monitored order accuracy and service timing, stepping in on the floor whenever a shift was stretched."
+        "Supervised front-of-house staff during peak periods, moving team members to where they were needed to keep service on time and up to standard.",
+        "Resolved guest complaints in person by listening first, then putting the problem right quickly.",
+        "Checked order accuracy and timing, and worked the floor with the team when a shift was short."
       ],
       "onResume": "points"
     },
@@ -184,9 +206,9 @@
       "points": [
         "Handled ticketing, check-in and guest entry, welcoming attendees on arrival.",
         "Provided bar and beverage service in line with Smart Serve standards.",
-        "Monitored event inventory and communicated restocking needs to the team.",
+        "Tracked event inventory and told the team what needed restocking.",
         "Promoted weekly event themes to students on social media.",
-        "Cross-trained in each event function and covered wherever the team needed support."
+        "Learned each event role, so I could cover tickets, bar or stock when the team was short."
       ],
       "onResume": "points"
     },
@@ -306,7 +328,7 @@
       "title": "Food and beverage",
       "items": [
         "Bartending",
-        "Beverage service",
+        "Food and beverage service",
         "Table service",
         "Food safety",
         "Cash handling",
@@ -316,9 +338,10 @@
     {
       "title": "Strengths and software",
       "items": [
-        "Communication",
+        "Attention to detail",
+        "Problem solving",
         "Time management",
-        "Organization",
+        "Communication",
         "Microsoft 365",
         "Canva",
         "ServiceNow"
