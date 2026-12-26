@@ -127,12 +127,14 @@ h2 + .job { margin-top: 20px; }
 /* Certificates */
 .certs + .certs { padding-top: 0; }
 .certs ul { list-style: none; padding: 0; margin-top: 28px; border-top: 3px solid var(--ink); }
-.certs li { max-width: none; display: grid; grid-template-columns: 1.6fr 1.2fr 180px; gap: 28px; padding: 22px 0; border-bottom: 1px solid var(--rule); }
+.certs li { max-width: none; display: grid; grid-template-columns: 1.6fr 1.2fr; gap: 28px; padding: 22px 0; border-bottom: 1px solid var(--rule); }
+.certs li:has(.scan) { grid-template-columns: 1.6fr 1.2fr 180px; }
 .certs a { display: inline-block; padding-block: 8px; color: var(--blue); font-weight: 700; }
 
 /* About */
 .story p { font-size: 20px; margin-bottom: 20px; }
 .built { background: #eeedff; }
+.built .btn { margin-top: 28px; }
 .built dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px 48px; margin: 36px 0; }
 .built dt { font-weight: 750; font-size: 19px; margin-bottom: 4px; }
 
@@ -144,6 +146,7 @@ h2 + .job { margin-top: 20px; }
 #planner output { font-weight: 800; font-variant-numeric: tabular-nums; }
 #planner input[type=range] { accent-color: var(--blue); }
 #planner select, #planner input:not([type=range]) { width: 154px; min-height: 44px; padding: 6px 10px; font: inherit; font-size: 16px; color: inherit; background: #fff; border: 2px solid #8a88b8; border-radius: 6px; }
+.quick { margin: 2px 0 10px; font-weight: 750; color: var(--blue); }
 .unit { display: flex; align-items: center; gap: 6px; }
 summary { min-height: 44px; margin-top: 10px; display: list-item; padding-block: 8px; font-weight: 700; cursor: pointer; }
 #planner .actions { margin-top: 16px; gap: 8px; }
@@ -206,6 +209,7 @@ meter::-moz-meter-bar { background: var(--blue); }
 .quotes blockquote { margin: 0 0 10px; font-size: 24px; line-height: 1.4; max-width: 50ch; }
 
 /* Resume */
+.cv-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 .cv-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-block: 24px; }
 .cv-page main { background: #eeedff; padding-bottom: 56px; }
 .cv { width: min(816px, 100% - 32px); margin-inline: auto; background: #fff; padding: clamp(24px, 6vw, 56px); font-size: 16px; line-height: 1.45; overflow-wrap: anywhere; }
@@ -239,7 +243,7 @@ footer .fine { font-size: 15px; margin-top: 56px; }
 
 @media (max-width: 600px) {
   .cv article { grid-template-columns: minmax(0, 1fr); }
-  .flow, .job, .certs li, .ready li { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .flow, .job, .certs li, .certs li:has(.scan), .ready li { grid-template-columns: minmax(0, 1fr); gap: 6px; }
   .flow { row-gap: 40px; }
   .stages { grid-template-columns: repeat(2, 1fr); }
   .staff { grid-template-columns: repeat(2, 1fr); }
@@ -256,16 +260,18 @@ footer .fine { font-size: 15px; margin-top: 56px; }
 }
 
 @media print {
-  @page { size: letter; margin: 11mm 14mm; }
+  @page { size: letter; margin: 9mm 14mm; }
   .top, footer, .skip, .cv-bar, #planner, .note, .head .lead { display: none; }
   body, .cv-page main { background: #fff; padding: 0; font-size: 11pt; }
   .head { background: none; color: var(--ink); padding: 0; }
   .desk { display: block; padding: 0; }
   .cues li, .budget tr, .cv article { break-inside: avoid; }
   .cv article { grid-template-columns: minmax(0, 1fr) auto; }
-  .cv { width: 100%; padding: 0; font-size: 10pt; line-height: 1.24; }
+  .cv, .cv h1, .cv h2, .cv h3 { font-family: Arial, "Liberation Sans", sans-serif; }
+  .cv { width: 100%; padding: 0; font-size: 10pt; line-height: 1.2; }
+  .cv a { text-decoration: none; }
   .cv h1 { font-size: 21pt; letter-spacing: 0; margin-bottom: 8pt; }
   .cv h2 { font-size: 11.5pt; margin: 5.5pt 0 2pt; padding-bottom: 1pt; }
-  .cv h3 { font-size: 10.5pt; margin-top: 4pt; }
+  .cv h3 { font-size: 10pt; margin-top: 4pt; }
   .cv .when { font-size: 10pt; }
 }

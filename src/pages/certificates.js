@@ -25,7 +25,7 @@ function row(cert, draft) {
   return `    <li>
       <div><h3>${esc(cert.name)}</h3><p>${esc(cert.use)}</p></div>
       <p class="when">${details.join('<br>')}</p>
-      <div class="scan">${scan(cert, draft)}</div>
+      ${cert.file || draft ? `<div class="scan">${scan(cert, draft)}</div>` : ''}
     </li>`;
 }
 

@@ -33,8 +33,8 @@ export default (content, draft) => {
   <div class="wrap">
     <div class="pitch">
       ${portrait.src ? `<img class="portrait" src="${esc(portrait.src)}" alt="${esc(portrait.alt)}" width="${portrait.w}" height="${portrait.h}">` : spot(draft, 'Your portrait')}
-      <h1>I’m Aryaman. I help events run smoothly, from doors open to last guest out.</h1>
-      <p>I bring hands-on experience in front-of-house supervision, guest services, bartending and volunteer event coordination. I’m relocating to Toronto and looking for an entry-level events or hospitality role anywhere in Ontario.</p>
+      <h1>Event coordination and guest services, from doors open to last guest out.</h1>
+      <p>I’m Aryaman. I’ve supervised a front-of-house team at Swiss Chalet, worked the bar on live event nights and volunteered as an event coordinator. I’m Smart Serve certified, relocating to Toronto and looking for a full-time events or hospitality role anywhere in Ontario.</p>
       <div class="actions">
         <a class="btn" href="resume.html">See my resume</a>
         <a class="btn line" href="sample-event-plan.html">Try the event planner</a>
@@ -58,12 +58,14 @@ ${each(jobs, (j) => `        <button type="button" data-stage="${j.id}" data-cap
 
 <section class="facts" aria-label="At a glance">
   <dl class="wrap">
-    <div><dt>guests at the student events I supported</dt><dd>150 to 200</dd></div>
-    <div><dt>hospitality and event teams I’ve worked on</dt><dd>4</dd></div>
     <div><dt>supervising restaurant shifts</dt><dd>18 months</dd></div>
+    <div><dt>to Shift Supervisor at Swiss Chalet</dt><dd>Promoted</dd></div>
+    <div><dt>guests at the student events I supported</dt><dd>150 to 200</dd></div>
     <div><dt>Smart Serve valid until</dt><dd>Sep 2029</dd></div>
   </dl>
 </section>
+
+${quotes(references, draft)}
 
 <section id="skills" class="case">
   <div class="wrap">
@@ -82,7 +84,6 @@ ${each(experience.filter((e) => e.group === 'events'), role)}
 </section>
 
 ${gallery(photos, draft)}
-${quotes(references, draft)}
 
 <section class="plan-ad">
   <div class="wrap">
@@ -102,6 +103,14 @@ ${quotes(references, draft)}
   </div>
 </section>
 
+<section class="wrap ready">
+  <h2>Certified for hospitality work in Ontario</h2>
+  <ul>
+${each(certificates.filter((c) => c.group === 'event'), (c) => `    <li><strong>${esc(c.name)}</strong> ${esc(c.use)}${c.expires ? `, valid until ${esc(c.expires)}` : ''}</li>`)}
+  </ul>
+  <a class="more" href="certifications.html">View all certifications</a>
+</section>
+
 <section class="it">
   <div class="wrap">
     <h2>Transferable skills from IT</h2>
@@ -114,14 +123,6 @@ ${each(transfer, (t) => `        <tr><td>${esc(t.it)}</td><td>${esc(t.event)}</t
     </table>
     <a class="btn line" href="about.html#it">See my IT background</a>
   </div>
-</section>
-
-<section class="wrap ready">
-  <h2>Certified for hospitality work in Ontario</h2>
-  <ul>
-${each(certificates.filter((c) => c.group === 'event'), (c) => `    <li><strong>${esc(c.name)}</strong> ${esc(c.use)}${c.expires ? `, valid until ${esc(c.expires)}` : ''}</li>`)}
-  </ul>
-  <a class="more" href="certifications.html">View all certifications</a>
 </section>`,
   });
 };

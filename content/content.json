@@ -10,7 +10,7 @@
     "linkedin": "https://www.linkedin.com/in/aryaman-kamat/",
     "github": "https://github.com/aryamankamat",
     "location": "Relocating to Toronto. Open to roles across Ontario.",
-    "availability": "Available evenings and weekends.",
+    "availability": "Looking for full-time work, including evenings and weekends.",
     "languages": [
       {
         "name": "English",
@@ -47,7 +47,13 @@
   "video": "",
   "resumePdf": "assets/uploads/aryaman-kamat-resume.pdf",
   "photos": [],
-  "references": [],
+  "references": [
+    {
+      "quote": "I recommend Aryaman without hesitation. He’s dependable, he learns quickly, and he genuinely cares about doing right by the people in front of him.",
+      "name": "Susan Scarff",
+      "role": "Director of Operations, Swiss Chalet, Ontario Region"
+    }
+  ],
   "jobs": [
     {
       "id": "promotion",
@@ -177,9 +183,10 @@
       "dates": "Feb 2025 to Jul 2026",
       "summary": "Supervised the front-of-house team in a high-volume, full-service restaurant while completing a full-time diploma.",
       "points": [
-        "Supervised front-of-house staff during peak periods, moving team members to where they were needed to keep service on time and up to standard.",
+        "Supervised front-of-house staff during peak periods, moving people where needed to keep service on time.",
         "Resolved guest complaints in person by listening first, then putting the problem right quickly.",
-        "Checked order accuracy and timing, and worked the floor with the team when a shift was short."
+        "Checked order accuracy and timing, and worked the floor with the team when a shift was short.",
+        "Served as the regular closing supervisor, counting the till and closing out the day, and trained new team members."
       ],
       "onResume": "points"
     },
@@ -189,10 +196,11 @@
       "org": "Swiss Chalet",
       "place": "Sarnia, Ontario",
       "dates": "Aug 2024 to Feb 2025",
-      "summary": "Upsold through personal recommendations, built rapport with regular guests and was promoted to Shift Supervisor.",
+      "summary": "Upsold consistently through personal recommendations, built rapport with regular guests, earned the Line Cook designation and was promoted to Shift Supervisor.",
       "points": [
         "Built rapport with regular guests, who asked for me on return visits.",
-        "Upsold menu items through personal recommendations based on each guest’s preferences."
+        "Recommended items based on what each table wanted, instead of pushing the same add-ons on everyone.",
+        "Learned prep, cooking and hygiene standards in the kitchen and earned the Line Cook designation."
       ],
       "onResume": "summary"
     },
@@ -206,9 +214,8 @@
       "points": [
         "Handled ticketing, check-in and guest entry, welcoming attendees on arrival.",
         "Provided bar and beverage service in line with Smart Serve standards.",
-        "Tracked event inventory and told the team what needed restocking.",
         "Promoted weekly event themes to students on social media.",
-        "Learned each event role, so I could cover tickets, bar or stock when the team was short."
+        "Tracked event inventory and restocking, and covered tickets or bar when the team was short."
       ],
       "onResume": "points"
     },
@@ -287,16 +294,8 @@
       "event": "Triaging competing issues during a live event"
     },
     {
-      "it": "Response targets and escalation paths",
-      "event": "Bringing in the right person before a small issue grows"
-    },
-    {
       "it": "Documenting findings, risks and actions",
       "event": "Clear shift handovers and post-event reports"
-    },
-    {
-      "it": "Explaining technical issues simply",
-      "event": "Clear communication with guests, vendors and staff"
     },
     {
       "it": "Learning new software quickly",
@@ -321,15 +320,15 @@
         "Customer service",
         "Front-of-house supervision",
         "Team leadership",
-        "Conflict resolution"
+        "Staff training"
       ]
     },
     {
       "title": "Food and beverage",
       "items": [
         "Bartending",
-        "Food and beverage service",
         "Table service",
+        "Upselling",
         "Food safety",
         "Cash handling",
         "POS systems"
@@ -340,33 +339,34 @@
       "items": [
         "Attention to detail",
         "Problem solving",
+        "Conflict resolution",
         "Time management",
+        "Organization",
         "Communication",
         "Microsoft 365",
-        "Canva",
-        "ServiceNow"
+        "Canva"
       ]
     }
   ],
   "strengths": [
     {
-      "title": "Event operations support",
-      "detail": "Ticketing, guest check-in, beverage service, event inventory and promotion for events of 150 to 200 guests.",
-      "where": "Lambton College"
-    },
-    {
-      "title": "Guest services",
-      "detail": "Warm, attentive service, personal recommendations and calm complaint resolution.",
-      "where": "Swiss Chalet, Tim Hortons"
-    },
-    {
       "title": "Front-of-house supervision",
-      "detail": "Directing staff during peak periods, supporting the team on the floor and maintaining service standards.",
+      "detail": "I moved people to where they were needed at peak, worked the floor when a shift was short, and was the regular closing supervisor.",
       "where": "Swiss Chalet"
     },
     {
+      "title": "Guest services",
+      "detail": "Regular guests asked for me on return visits. When someone had a complaint, I listened first, then put it right.",
+      "where": "Swiss Chalet"
+    },
+    {
+      "title": "Event operations support",
+      "detail": "I covered ticketing, guest check-in, beverage service, event inventory and promotion for events of 150 to 200 guests.",
+      "where": "Lambton College"
+    },
+    {
       "title": "Food and beverage service",
-      "detail": "Bartending, table service, food safety, cash handling and POS systems.",
+      "detail": "I’ve worked bar and tables on live event nights, handled cash and card payments on a POS system, and trained in food safety.",
       "where": "Billy’s BrewStirs, Swiss Chalet, Lambton College"
     }
   ]

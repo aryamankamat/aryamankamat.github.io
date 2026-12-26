@@ -39,6 +39,7 @@ function showStaff(staff) {
   $('staff').replaceChildren(...rows);
   $('people').textContent = headcount(staff);
   $('expected').textContent = expectedGuests(plan);
+  $('quick').textContent = `${expectedGuests(plan)} guests, ${headcount(staff)} on the team, ${money.format(budget(plan).total)}`;
 }
 
 function showBudget() {

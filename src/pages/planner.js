@@ -27,6 +27,7 @@ export default (content) =>
   <form id="planner" aria-label="Event details">
     <label for="tickets">Tickets <output id="tickets-out" for="tickets">${DEFAULTS.tickets}</output></label>
     <input id="tickets" name="tickets" type="range" min="${LIMITS.tickets[0]}" max="${LIMITS.tickets[1]}" step="5" value="${DEFAULTS.tickets}">
+    <p id="quick" class="quick"></p>
     <label for="entry">Entry
       <select id="entry" name="entry"><option value="paid">Paid tickets</option><option value="free">Free RSVP</option></select>
     </label>

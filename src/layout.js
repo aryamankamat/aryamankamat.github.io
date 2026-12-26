@@ -30,7 +30,7 @@ const searchData = ({ site, person, skills, education, certificates }) => ({
 const footer = ({ site, person }) => `<footer id="contact">
   <div class="wrap">
     <h2>Hiring for your events team? Let’s talk.</h2>
-    <p>I’m looking for Event Coordinator, Events Assistant, Banquet and Guest Services roles. I’m relocating to Toronto and open to roles across Ontario. Available evenings and weekends.</p>
+    <p>I’m looking for Event Coordinator, Events Assistant, Banquet and Guest Services roles. I’m relocating to Toronto and open to full-time roles across Ontario, including evenings and weekends.</p>
     <p class="mail"><a href="mailto:${person.email}">${person.email}</a></p>
     <div class="actions">
       <button class="btn" type="button" data-copy="${person.email}">Copy email</button>
