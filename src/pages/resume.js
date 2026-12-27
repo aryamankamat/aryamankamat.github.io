@@ -30,7 +30,7 @@ export default (content) => {
   <header>
     <h1>${esc(person.name)}</h1>
     <p><strong>${esc(person.role)}</strong></p>
-    <p><a href="mailto:${esc(person.email)}">${esc(person.email)}</a> · <a href="${esc(person.linkedin)}">linkedin.com/in/aryaman-kamat</a> · <a href="${esc(site.url)}">aryamankamat.github.io</a><br>${esc(person.location)}</p>
+    <p><a href="mailto:${esc(person.email)}">${esc(person.email)}</a> · <a href="${esc(person.linkedin)}">linkedin.com/in/aryaman-kamat</a> · <a href="${esc(site.url)}">aryamankamat.github.io</a><br>${esc(person.location)} Valid driver’s licence and own car.</p>
   </header>
   <section>
     <h2>Professional summary</h2>
