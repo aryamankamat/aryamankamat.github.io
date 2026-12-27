@@ -9,7 +9,7 @@
     "email": "work.aryamankamat@gmail.com",
     "linkedin": "https://www.linkedin.com/in/aryaman-kamat/",
     "github": "https://github.com/aryamankamat",
-    "location": "Relocating to Toronto. Open to roles across Ontario.",
+    "location": "Relocating to Toronto. Open to roles across Canada.",
     "availability": "Looking for full-time work, including evenings and weekends.",
     "languages": [
       {
@@ -249,11 +249,12 @@
       "org": "Persistent Systems",
       "place": "Pune, India",
       "dates": "Jul 2023 to Jun 2024",
-      "summary": "Completed a six-month program in ticket prioritization, escalation and client communication (ServiceNow).",
+      "summary": "Trained in IT support and infrastructure, including ServiceNow ticketing, Microsoft Azure, Active Directory, networking and virtualization.",
       "points": [
+        "Trained in Microsoft Azure, Active Directory, networking and virtualization (Hyper-V and Nutanix).",
+        "Practised troubleshooting, including on Linux systems.",
         "Learned to log, prioritize and escalate requests in ServiceNow against response targets.",
-        "Practised explaining technical issues to clients in clear, everyday language.",
-        "Worked across several business systems, including Microsoft 365."
+        "Practised explaining technical issues to clients in clear, everyday language."
       ],
       "onResume": "summary"
     },

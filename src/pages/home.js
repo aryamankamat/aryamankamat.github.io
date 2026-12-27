@@ -25,7 +25,7 @@ export default (content, draft) => {
 
   return layout(content, {
     file: 'index.html',
-    title: 'Aryaman Kamat | Event Coordinator, Toronto and Ontario',
+    title: 'Aryaman Kamat | Event Coordinator, Toronto and Canada',
     description:
       'Aryaman Kamat: event coordination, guest services, front-of-house supervision, and food and beverage service. Smart Serve certified. Relocating to Toronto.',
     scripts: ['floor.js'],
@@ -34,7 +34,7 @@ export default (content, draft) => {
     <div class="pitch">
       ${portrait.src ? `<img class="portrait" src="${esc(portrait.src)}" alt="${esc(portrait.alt)}" width="${portrait.w}" height="${portrait.h}">` : spot(draft, 'Your portrait')}
       <h1>Event coordination and guest services, from doors open to last guest out.</h1>
-      <p>I’m Aryaman. I’ve supervised a front-of-house team at Swiss Chalet, worked the bar on live event nights and volunteered as an event coordinator. I’m Smart Serve certified, relocating to Toronto and looking for a full-time events or hospitality role anywhere in Ontario.</p>
+      <p>I’m Aryaman. I’ve supervised a front-of-house team at Swiss Chalet, worked the bar on live event nights and volunteered as an event coordinator. I’m Smart Serve certified, relocating to Toronto and looking for a full-time events or hospitality role in Ontario or anywhere in Canada.</p>
       <div class="actions">
         <a class="btn" href="resume.html">See my resume</a>
         <a class="btn line" href="sample-event-plan.html">Try the event planner</a>
