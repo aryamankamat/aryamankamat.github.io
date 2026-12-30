@@ -9,8 +9,8 @@
     "email": "work.aryamankamat@gmail.com",
     "linkedin": "https://www.linkedin.com/in/aryaman-kamat/",
     "github": "https://github.com/aryamankamat",
-    "location": "Relocating to Toronto. Open to roles across Canada.",
-    "availability": "Looking for full-time work, including evenings and weekends.",
+    "location": "Toronto, Ontario. Open to roles across Canada.",
+    "availability": "Available to start right away, including evenings and weekends.",
     "languages": [
       {
         "name": "English",
@@ -177,6 +177,21 @@
   "experience": [
     {
       "group": "events",
+      "role": "Team Member (Full-time)",
+      "org": "Tim Hortons",
+      "place": "Sarnia, Ontario",
+      "dates": "Aug 2026 to Dec 2026",
+      "summary": "Took on shift lead duties, including guest complaints, training new employees, the till and closing checks. Left on moving to Toronto.",
+      "points": [
+        "Led shifts and supported the team during service.",
+        "Resolved guest complaints.",
+        "Trained new employees.",
+        "Handled the till and checked that closing duties were complete."
+      ],
+      "onResume": "summary"
+    },
+    {
+      "group": "events",
       "role": "Shift Supervisor (Part-time)",
       "org": "Swiss Chalet",
       "place": "Sarnia, Ontario",
@@ -232,16 +247,6 @@
         "Processed cash and card payments accurately using the point of sale (POS) system."
       ],
       "onResume": "points"
-    },
-    {
-      "group": "current",
-      "role": "Team Member (Full-time)",
-      "org": "Tim Hortons",
-      "place": "Sarnia, Ontario",
-      "dates": "Aug 2026 to present",
-      "summary": "Provide friendly, accurate counter service in a fast-paced restaurant, following food safety standards.",
-      "points": [],
-      "onResume": "summary"
     },
     {
       "group": "it",

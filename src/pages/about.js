@@ -21,7 +21,7 @@ export default (content, draft) => {
 </section>
 <section class="wrap story">
   <p>While I was studying in Pune, I assisted behind the bar in a venue that hosted live events. That was my first look at how much preparation goes into a successful event.</p>
-  <p>I finished my degree in computer applications, trained in IT support and cybersecurity, and came to Canada for a diploma in full-stack software development. Alongside it, I worked part-time at Swiss Chalet, where I was promoted to Shift Supervisor, and volunteered as an event coordinator.</p>
+  <p>I finished my degree in computer applications, trained in IT support and cybersecurity, and came to Canada for a diploma in full-stack software development. Alongside it, I worked part-time at Swiss Chalet, where I was promoted to Shift Supervisor, and volunteered as an event coordinator. I then worked at Tim Hortons, where I took on shift lead duties, and moved to Toronto at the end of 2026.</p>
   <p>Through all of it, I enjoyed the hospitality work most, especially looking after guests. Now I’m looking for a full-time events or hospitality role.</p>
   <p>Outside work, I practise DJing and follow techno and live music. It has taught me how sound, timing and pacing shape a guest’s experience.</p>
   <p>I speak ${esc(spoken(person.languages))}.</p>

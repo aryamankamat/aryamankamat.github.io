@@ -17,7 +17,7 @@ export default (content) => {
     file: 'resume.html',
     title: 'Resume: Event Coordination and Guest Services | Aryaman Kamat',
     description:
-      'One-page resume for Aryaman Kamat: event coordination, guest services, front-of-house supervision, Smart Serve certified, relocating to Toronto.',
+      'One-page resume for Aryaman Kamat: event coordination, guest services, front-of-house supervision, Smart Serve certified, based in Toronto.',
     cls: 'cv-page',
     body: `<div class="wrap cv-bar">
   <p>One page, ready to print or save as a PDF.</p>
@@ -34,7 +34,7 @@ export default (content) => {
   </header>
   <section>
     <h2>Professional summary</h2>
-    <p>Former restaurant shift supervisor and volunteer event coordinator with front-of-house, food and beverage service, bartending and guest relations experience. Supervised restaurant staff through peak service at Swiss Chalet, and supported ticketing, bar service, inventory and promotion at student events of 150 to 200 guests. Smart Serve and Food Handler certified. Quick to learn new event, booking and POS software. ${esc(person.availability)}</p>
+    <p>Former restaurant shift supervisor and volunteer event coordinator with front-of-house, food and beverage service, bartending and guest relations experience. Promoted at Swiss Chalet, took on shift lead duties at Tim Hortons, and supported student events of 150 to 200 guests. Smart Serve and Food Handler certified. Quick to learn new event, booking and POS software. ${esc(person.availability)}</p>
   </section>
   <section>
     <h2>Core skills</h2>

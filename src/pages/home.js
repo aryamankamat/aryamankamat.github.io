@@ -27,14 +27,14 @@ export default (content, draft) => {
     file: 'index.html',
     title: 'Aryaman Kamat | Event Coordinator, Toronto and Canada',
     description:
-      'Aryaman Kamat: event coordination, guest services, front-of-house supervision, and food and beverage service. Smart Serve certified. Relocating to Toronto.',
+      'Aryaman Kamat: event coordination, guest services, front-of-house supervision, and food and beverage service. Smart Serve certified. Based in Toronto.',
     scripts: ['floor.js'],
     body: `<section class="hero">
   <div class="wrap">
     <div class="pitch">
       ${portrait.src ? `<img class="portrait" src="${esc(portrait.src)}" alt="${esc(portrait.alt)}" width="${portrait.w}" height="${portrait.h}">` : spot(draft, 'Your portrait')}
       <h1>Event coordination and guest services, from doors open to last guest out.</h1>
-      <p>I’m Aryaman. I’ve supervised a front-of-house team at Swiss Chalet, worked the bar on live event nights and volunteered as an event coordinator. I’m Smart Serve certified, relocating to Toronto and looking for a full-time events or hospitality role in Ontario or anywhere in Canada.</p>
+      <p>I’m Aryaman. I’ve supervised a front-of-house team at Swiss Chalet, worked the bar on live event nights and volunteered as an event coordinator. I’m Smart Serve certified, based in Toronto and looking for a full-time events or hospitality role in Ontario or anywhere in Canada.</p>
       <div class="actions">
         <a class="btn" href="resume.html">See my resume</a>
         <a class="btn line" href="sample-event-plan.html">Try the event planner</a>
@@ -58,7 +58,7 @@ ${each(jobs, (j) => `        <button type="button" data-stage="${j.id}" data-cap
 
 <section class="facts" aria-label="At a glance">
   <dl class="wrap">
-    <div><dt>supervising restaurant shifts</dt><dd>18 months</dd></div>
+    <div><dt>supervising restaurant shifts at Swiss Chalet</dt><dd>18 months</dd></div>
     <div><dt>to Shift Supervisor at Swiss Chalet</dt><dd>Promoted</dd></div>
     <div><dt>guests at the student events I supported</dt><dd>150 to 200</dd></div>
     <div><dt>Smart Serve valid until</dt><dd>Sep 2029</dd></div>
@@ -80,7 +80,6 @@ ${each(strengths, (s) => `      <li><h3>${esc(s.title)}</h3><p>${esc(s.detail)}<
 <section id="experience" class="wrap">
   <h2>Events and hospitality experience</h2>
 ${each(experience.filter((e) => e.group === 'events'), role)}
-  <p class="now">I currently work full-time as a Team Member at Tim Hortons in Sarnia.</p>
 </section>
 
 ${gallery(photos, draft)}

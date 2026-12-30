@@ -18,7 +18,7 @@ const searchData = ({ site, person, skills, education, certificates }) => ({
     name: person.name,
     url: `${site.url}/`,
     email: `mailto:${person.email}`,
-    description: 'Event coordination and guest services candidate relocating to Toronto and open to roles across Canada.',
+    description: 'Event coordination and guest services candidate based in Toronto and open to roles across Canada.',
     sameAs: [person.linkedin, person.github],
     knowsAbout: skills.flatMap((s) => s.items),
     knowsLanguage: person.languages.map((l) => l.name),
@@ -30,7 +30,7 @@ const searchData = ({ site, person, skills, education, certificates }) => ({
 const footer = ({ site, person }) => `<footer id="contact">
   <div class="wrap">
     <h2>Hiring for your events team? Let’s talk.</h2>
-    <p>I’m looking for Event Coordinator, Events Assistant, Banquet and Guest Services roles. I’m relocating to Toronto and open to full-time roles across Ontario and the rest of Canada, including evenings and weekends.</p>
+    <p>I’m looking for Event Coordinator, Events Assistant, Banquet and Guest Services roles. I live in Toronto, I can start right away, and I’m open to full-time roles across Ontario and the rest of Canada, including evenings and weekends.</p>
     <p class="mail"><a href="mailto:${person.email}">${person.email}</a></p>
     <div class="actions">
       <button class="btn" type="button" data-copy="${person.email}">Copy email</button>
